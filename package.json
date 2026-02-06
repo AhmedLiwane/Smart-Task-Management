@@ -1,0 +1,17 @@
+{
+  "name": "todo-project",
+  "version": "1.0.0",
+  "description": "- **Backend:** NestJS, TypeORM, SQLite\r - **Frontend:** React (Vite), Material UI (MUI), Axios\r - **Language:** TypeScript / JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "concurrently \"cd backend && npm run start:dev\" \"cd frontend && npm run dev\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
